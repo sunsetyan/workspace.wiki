@@ -1,13 +1,13 @@
 Welcome to Galaxy WIKI!
 
 == 关于Galaxy ==
-* [[Introduction 介绍]]
-* [[Features 特性]]
-* [[Usage 使用指南]]
+* [[Introduction | 介绍]]
+* [[Features | 特性]]
+* [[Usage | 使用指南]]
 
 == 开发管理相关 ==
-* [[DevelopmentSpecification 开发规范]]
-* [[PMSpecification 运维规范]]
+* [[DevelopmentSpecification | 开发规范]]
+* [[PMSpecification | 运维规范]]
 
 == 文档 ==
 
