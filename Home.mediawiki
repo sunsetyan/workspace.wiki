@@ -1,0 +1,20 @@
+Welcome to Galaxy WIKI!
+
+== 关于Galaxy ==
+* [[Introduction 介绍]]
+* [[Features 特性]]
+* [[Usage 使用指南]]
+
+== 开发管理相关 ==
+* [[DevelopmentSpecification 开发规范]]
+* [[PMSpecification 运维规范]]
+
+== 文档 ==
+
+== 图书馆 ==
+
+== 入门 ==
+* 本wiki支持使用MediaWiki | Markdown两种语法
+* [[Convention 一些约定]]
+* [//meta.wikimedia.org/wiki/Help:Contents MediaWiki用户指南]
+* [//en.wikipedia.org/wiki/Markdown#Example Markdown Start up]
